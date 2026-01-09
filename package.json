@@ -16,8 +16,8 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-redux": "^9.1.2",
-    "react-router": "^6.23.1",
-    "react-router-dom": "^6.23.1",
+    "react-router": "^6.30.3",
+    "react-router-dom": "^6.30.3",
     "switchblade-sdk": "^1.2.1"
   },
   "devDependencies": {
